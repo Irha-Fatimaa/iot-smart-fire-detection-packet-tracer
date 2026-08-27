@@ -1,0 +1,17 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+.vscode/
+
+# Python cache and local test output
+__pycache__/
+*.py[cod]
+*.log
+
+# Packet Tracer temporary and backup files
+*.pkz
+*.bak
+~$*

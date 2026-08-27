@@ -1,0 +1,9 @@
+*.pkt binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
